@@ -1,5 +1,7 @@
 # Agent Skills
 
+> 两个 Skill 已拆分为独立项目，后续请分别访问 [pcb-design-review](https://github.com/Dcluzi/pcb-design-review) 和 [decompose-problems](https://github.com/Dcluzi/decompose-problems)。本仓库保留拆分前的文件与历史记录。
+
 两套可独立使用的中文技能。先把目标拆成能验收的任务，再针对具体工程执行和复核。
 
 | 技能 | 适用场景 | 入口 |
