@@ -29,3 +29,7 @@ python3 -c "import pcbnew as k; print(k.GetBuildVersion())"
 ```
 
 若系统有多个 Python，请在后续命令中使用通过检查的解释器。将示例输出放在新目录，保留原工程。ERC 和 DRC 只覆盖已配置的检查项，投板前仍需核实器件、工艺及实物测试要求。
+
+## 许可证
+
+本仓库内容按 GNU 通用公共许可证第三版（GPL-3.0-only）授权，详情见 [LICENSE](LICENSE)。
